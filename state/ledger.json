@@ -155,6 +155,11 @@
    "t": "2026-11-22T09:52:55Z",
    "equity": 980.79,
    "cash": 980.79
+  },
+  {
+   "t": "2026-11-23T10:18:57Z",
+   "equity": 980.79,
+   "cash": 980.79
   }
  ],
  "runs": [
@@ -318,8 +323,20 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 8.0
+  },
+  {
+   "t": "2026-11-23T10:18:57Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "basketball_nba",
+    "icehockey_nhl",
+    "soccer_spain_la_liga"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 3.0
   }
  ],
  "last_scan": [],
- "credits_remaining": 443.0
+ "credits_remaining": 440.0
 }
