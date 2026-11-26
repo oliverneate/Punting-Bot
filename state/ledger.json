@@ -170,6 +170,11 @@
    "t": "2026-11-25T10:18:41Z",
    "equity": 980.79,
    "cash": 980.79
+  },
+  {
+   "t": "2026-11-26T10:18:07Z",
+   "equity": 980.79,
+   "cash": 980.79
   }
  ],
  "runs": [
@@ -369,8 +374,26 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 5.0
+  },
+  {
+   "t": "2026-11-26T10:18:07Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "icehockey_nhl",
+    "basketball_nba",
+    "americanfootball_nfl",
+    "soccer_australia_aleague",
+    "soccer_spain_la_liga",
+    "soccer_italy_serie_a",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "soccer_epl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 9.0
   }
  ],
  "last_scan": [],
- "credits_remaining": 434.0
+ "credits_remaining": 425.0
 }
