@@ -1,35 +1,8 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 952.5065,
+ "cash": 975.2305,
  "open": [
-  {
-   "book": "pointsbetau",
-   "selection": "Nottingham Forest",
-   "odds": 2.6,
-   "fair_prob": 0.40655620631397876,
-   "fair_odds": 2.459684502338433,
-   "edge": 0.05704613641634482,
-   "books_used": 8,
-   "sharp": true,
-   "event_id": "40d95e660c301c2d8a5a7a6317017b65",
-   "sport": "soccer_epl",
-   "league": "Premier League",
-   "country": "England",
-   "commence": "2026-11-27T20:00:00Z",
-   "game": "Nottingham Forest v Chelsea",
-   "outcomes": [
-    "Chelsea",
-    "Draw",
-    "Nottingham Forest"
-   ],
-   "id": "d1812b65dd",
-   "placed": "2026-11-27T10:14:41Z",
-   "stake": 8.74,
-   "close_fair_prob": 0.40655620631397876,
-   "close_best_odds": 2.6,
-   "close_seen": "2026-11-27T10:14:41Z"
-  },
   {
    "book": "pointsbetau",
    "selection": "FC Schalke 04",
@@ -175,6 +148,37 @@
    "payout": 0.0,
    "profit": -20.0,
    "settled_at": "2026-11-14T09:51:05Z"
+  },
+  {
+   "book": "pointsbetau",
+   "selection": "Nottingham Forest",
+   "odds": 2.6,
+   "fair_prob": 0.40655620631397876,
+   "fair_odds": 2.459684502338433,
+   "edge": 0.05704613641634482,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "40d95e660c301c2d8a5a7a6317017b65",
+   "sport": "soccer_epl",
+   "league": "Premier League",
+   "country": "England",
+   "commence": "2026-11-27T20:00:00Z",
+   "game": "Nottingham Forest v Chelsea",
+   "outcomes": [
+    "Chelsea",
+    "Draw",
+    "Nottingham Forest"
+   ],
+   "id": "d1812b65dd",
+   "placed": "2026-11-27T10:14:41Z",
+   "stake": 8.74,
+   "close_fair_prob": 0.40655620631397876,
+   "close_best_odds": 2.6,
+   "close_seen": "2026-11-27T10:14:41Z",
+   "result": "won",
+   "payout": 22.72,
+   "profit": 13.98,
+   "settled_at": "2026-11-28T09:56:57Z"
   }
  ],
  "history": [
@@ -262,6 +266,11 @@
    "t": "2026-11-27T10:14:41Z",
    "equity": 980.79,
    "cash": 952.51
+  },
+  {
+   "t": "2026-11-28T09:56:57Z",
+   "equity": 994.77,
+   "cash": 975.23
   }
  ],
  "runs": [
@@ -497,42 +506,21 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 9.0
-  }
- ],
- "last_scan": [
-  {
-   "league": "Premier League",
-   "game": "Nottingham Forest v Chelsea",
-   "selection": "Nottingham Forest",
-   "book": "pointsbetau",
-   "odds": 2.6,
-   "fair_odds": 2.459684502338433,
-   "edge": 0.05704613641634482,
-   "commence": "2026-11-27T20:00:00Z",
-   "status": "bet"
   },
   {
-   "league": "Bundesliga",
-   "game": "SC Paderborn v FC Schalke 04",
-   "selection": "FC Schalke 04",
-   "book": "pointsbetau",
-   "odds": 3.0,
-   "fair_odds": 2.866304565291115,
-   "edge": 0.04664383412978523,
-   "commence": "2026-11-28T14:30:00Z",
-   "status": "bet"
-  },
-  {
-   "league": "Premier League",
-   "game": "Leeds United v Coventry City",
-   "selection": "Leeds United",
-   "book": "pointsbetau",
-   "odds": 1.57,
-   "fair_odds": 1.5211472615397883,
-   "edge": 0.03211571929647383,
-   "commence": "2026-11-28T15:00:00Z",
-   "status": "bet"
+   "t": "2026-11-28T09:56:57Z",
+   "settled": 1,
+   "placed": 0,
+   "scanned": [
+    "icehockey_nhl",
+    "soccer_spain_la_liga",
+    "soccer_italy_serie_a",
+    "basketball_nba"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 6.0
   }
  ],
- "credits_remaining": 416.0
+ "last_scan": [],
+ "credits_remaining": 410.0
 }
