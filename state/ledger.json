@@ -1,63 +1,8 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 975.2305,
- "open": [
-  {
-   "book": "pointsbetau",
-   "selection": "FC Schalke 04",
-   "odds": 3.0,
-   "fair_prob": 0.34888127804326174,
-   "fair_odds": 2.866304565291115,
-   "edge": 0.04664383412978523,
-   "books_used": 8,
-   "sharp": true,
-   "event_id": "f84a9da7eedd0ca11a28a1a7a8edddc7",
-   "sport": "soccer_germany_bundesliga",
-   "league": "Bundesliga",
-   "country": "Germany",
-   "commence": "2026-11-28T14:30:00Z",
-   "game": "SC Paderborn v FC Schalke 04",
-   "outcomes": [
-    "Draw",
-    "FC Schalke 04",
-    "SC Paderborn"
-   ],
-   "id": "82a25150f9",
-   "placed": "2026-11-27T10:14:41Z",
-   "stake": 5.72,
-   "close_fair_prob": 0.34888127804326174,
-   "close_best_odds": 3.0,
-   "close_seen": "2026-11-27T10:14:41Z"
-  },
-  {
-   "book": "pointsbetau",
-   "selection": "Leeds United",
-   "odds": 1.57,
-   "fair_prob": 0.6573985473225948,
-   "fair_odds": 1.5211472615397883,
-   "edge": 0.03211571929647383,
-   "books_used": 8,
-   "sharp": true,
-   "event_id": "0bc17a3c7d8153e72b94688960cc603a",
-   "sport": "soccer_epl",
-   "league": "Premier League",
-   "country": "England",
-   "commence": "2026-11-28T15:00:00Z",
-   "game": "Leeds United v Coventry City",
-   "outcomes": [
-    "Coventry City",
-    "Draw",
-    "Leeds United"
-   ],
-   "id": "7e4a7218c3",
-   "placed": "2026-11-27T10:14:41Z",
-   "stake": 13.82,
-   "close_fair_prob": 0.6573985473225948,
-   "close_best_odds": 1.57,
-   "close_seen": "2026-11-27T10:14:41Z"
-  }
- ],
+ "cash": 996.9279,
+ "open": [],
  "settled": [
   {
    "book": "sportsbet",
@@ -179,6 +124,68 @@
    "payout": 22.72,
    "profit": 13.98,
    "settled_at": "2026-11-28T09:56:57Z"
+  },
+  {
+   "book": "pointsbetau",
+   "selection": "FC Schalke 04",
+   "odds": 3.0,
+   "fair_prob": 0.34888127804326174,
+   "fair_odds": 2.866304565291115,
+   "edge": 0.04664383412978523,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "f84a9da7eedd0ca11a28a1a7a8edddc7",
+   "sport": "soccer_germany_bundesliga",
+   "league": "Bundesliga",
+   "country": "Germany",
+   "commence": "2026-11-28T14:30:00Z",
+   "game": "SC Paderborn v FC Schalke 04",
+   "outcomes": [
+    "Draw",
+    "FC Schalke 04",
+    "SC Paderborn"
+   ],
+   "id": "82a25150f9",
+   "placed": "2026-11-27T10:14:41Z",
+   "stake": 5.72,
+   "close_fair_prob": 0.34888127804326174,
+   "close_best_odds": 3.0,
+   "close_seen": "2026-11-27T10:14:41Z",
+   "result": "lost",
+   "payout": 0.0,
+   "profit": -5.72,
+   "settled_at": "2026-11-29T09:57:53Z"
+  },
+  {
+   "book": "pointsbetau",
+   "selection": "Leeds United",
+   "odds": 1.57,
+   "fair_prob": 0.6573985473225948,
+   "fair_odds": 1.5211472615397883,
+   "edge": 0.03211571929647383,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "0bc17a3c7d8153e72b94688960cc603a",
+   "sport": "soccer_epl",
+   "league": "Premier League",
+   "country": "England",
+   "commence": "2026-11-28T15:00:00Z",
+   "game": "Leeds United v Coventry City",
+   "outcomes": [
+    "Coventry City",
+    "Draw",
+    "Leeds United"
+   ],
+   "id": "7e4a7218c3",
+   "placed": "2026-11-27T10:14:41Z",
+   "stake": 13.82,
+   "close_fair_prob": 0.6573985473225948,
+   "close_best_odds": 1.57,
+   "close_seen": "2026-11-27T10:14:41Z",
+   "result": "won",
+   "payout": 21.7,
+   "profit": 7.88,
+   "settled_at": "2026-11-29T09:57:53Z"
   }
  ],
  "history": [
@@ -271,6 +278,11 @@
    "t": "2026-11-28T09:56:57Z",
    "equity": 994.77,
    "cash": 975.23
+  },
+  {
+   "t": "2026-11-29T09:57:53Z",
+   "equity": 996.93,
+   "cash": 996.93
   }
  ],
  "runs": [
@@ -519,8 +531,37 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 6.0
+  },
+  {
+   "t": "2026-11-29T09:57:53Z",
+   "settled": 2,
+   "placed": 0,
+   "scanned": [
+    "americanfootball_nfl",
+    "basketball_nba",
+    "soccer_italy_serie_a",
+    "soccer_epl",
+    "soccer_spain_la_liga",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "icehockey_nhl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 12.0
   }
  ],
- "last_scan": [],
- "credits_remaining": 410.0
+ "last_scan": [
+  {
+   "league": "Bundesliga",
+   "game": "TSG Hoffenheim v Augsburg",
+   "selection": "Augsburg",
+   "book": "pointsbetau",
+   "odds": 4.1,
+   "fair_odds": 3.937609892280833,
+   "edge": 0.041240781123978554,
+   "commence": "2026-11-29T16:30:00Z",
+   "status": "stake too small"
+  }
+ ],
+ "credits_remaining": 398.0
 }
