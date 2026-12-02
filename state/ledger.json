@@ -1,33 +1,33 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 976.9879,
+ "cash": 1003.3669,
  "open": [
   {
-   "book": "neds",
-   "selection": "Utah Jazz",
-   "odds": 2.35,
-   "fair_prob": 0.5102721541306522,
-   "fair_odds": 1.9597385275778851,
-   "edge": 0.19913956220703266,
-   "books_used": 8,
+   "book": "tab",
+   "selection": "Illawarra Hawks",
+   "odds": 2.3,
+   "fair_prob": 0.49963651776723594,
+   "fair_odds": 2.001454986654652,
+   "edge": 0.1491639908646425,
+   "books_used": 7,
    "sharp": true,
-   "event_id": "91ed2dba95756398ec7febd3bf857aab",
-   "sport": "basketball_nba",
-   "league": "NBA",
-   "country": "USA",
-   "commence": "2026-12-02T03:10:00Z",
-   "game": "Golden State Warriors v Utah Jazz",
+   "event_id": "41c5bb139b8fa5d66b5f1119414e8482",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-04T08:36:00Z",
+   "game": "Illawarra Hawks v Sydney Kings",
    "outcomes": [
-    "Golden State Warriors",
-    "Utah Jazz"
+    "Illawarra Hawks",
+    "Sydney Kings"
    ],
-   "id": "c84e0a7914",
-   "placed": "2026-12-01T11:21:48Z",
-   "stake": 19.94,
-   "close_fair_prob": 0.5102721541306522,
-   "close_best_odds": 2.35,
-   "close_seen": "2026-12-01T11:21:48Z"
+   "id": "013680de68",
+   "placed": "2026-12-02T11:20:42Z",
+   "stake": 20.48,
+   "close_fair_prob": 0.49963651776723594,
+   "close_best_odds": 2.3,
+   "close_seen": "2026-12-02T11:20:42Z"
   }
  ],
  "settled": [
@@ -213,6 +213,36 @@
    "payout": 21.7,
    "profit": 7.88,
    "settled_at": "2026-11-29T09:57:53Z"
+  },
+  {
+   "book": "neds",
+   "selection": "Utah Jazz",
+   "odds": 2.35,
+   "fair_prob": 0.5102721541306522,
+   "fair_odds": 1.9597385275778851,
+   "edge": 0.19913956220703266,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "91ed2dba95756398ec7febd3bf857aab",
+   "sport": "basketball_nba",
+   "league": "NBA",
+   "country": "USA",
+   "commence": "2026-12-02T03:10:00Z",
+   "game": "Golden State Warriors v Utah Jazz",
+   "outcomes": [
+    "Golden State Warriors",
+    "Utah Jazz"
+   ],
+   "id": "c84e0a7914",
+   "placed": "2026-12-01T11:21:48Z",
+   "stake": 19.94,
+   "close_fair_prob": 0.5102721541306522,
+   "close_best_odds": 2.35,
+   "close_seen": "2026-12-01T11:21:48Z",
+   "result": "won",
+   "payout": 46.86,
+   "profit": 26.92,
+   "settled_at": "2026-12-02T11:20:42Z"
   }
  ],
  "history": [
@@ -320,6 +350,11 @@
    "t": "2026-12-01T11:21:48Z",
    "equity": 996.93,
    "cash": 976.99
+  },
+  {
+   "t": "2026-12-02T11:20:42Z",
+   "equity": 1023.85,
+   "cash": 1003.37
   }
  ],
  "runs": [
@@ -615,20 +650,35 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 5.0
+  },
+  {
+   "t": "2026-12-02T11:20:42Z",
+   "settled": 1,
+   "placed": 1,
+   "scanned": [
+    "basketball_nba",
+    "soccer_epl",
+    "icehockey_nhl",
+    "basketball_nbl",
+    "soccer_spain_la_liga",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 8.0
   }
  ],
  "last_scan": [
   {
-   "league": "NBA",
-   "game": "Golden State Warriors v Utah Jazz",
-   "selection": "Utah Jazz",
-   "book": "neds",
-   "odds": 2.35,
-   "fair_odds": 1.9597385275778851,
-   "edge": 0.19913956220703266,
-   "commence": "2026-12-02T03:10:00Z",
+   "league": "NBL",
+   "game": "Illawarra Hawks v Sydney Kings",
+   "selection": "Illawarra Hawks",
+   "book": "tab",
+   "odds": 2.3,
+   "fair_odds": 2.001454986654652,
+   "edge": 0.1491639908646425,
+   "commence": "2026-12-04T08:36:00Z",
    "status": "bet"
   }
  ],
- "credits_remaining": 495.0
+ "credits_remaining": 487.0
 }
