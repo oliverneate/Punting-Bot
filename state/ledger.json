@@ -25,9 +25,9 @@
    "id": "013680de68",
    "placed": "2026-12-02T11:20:42Z",
    "stake": 20.48,
-   "close_fair_prob": 0.49963651776723594,
-   "close_best_odds": 2.3,
-   "close_seen": "2026-12-02T11:20:42Z"
+   "close_fair_prob": 0.40692034980911973,
+   "close_best_odds": 2.4,
+   "close_seen": "2026-12-03T11:28:01Z"
   }
  ],
  "settled": [
@@ -355,6 +355,11 @@
    "t": "2026-12-02T11:20:42Z",
    "equity": 1023.85,
    "cash": 1003.37
+  },
+  {
+   "t": "2026-12-03T11:28:01Z",
+   "equity": 1023.85,
+   "cash": 1003.37
   }
  ],
  "runs": [
@@ -665,20 +670,27 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 8.0
-  }
- ],
- "last_scan": [
+  },
   {
-   "league": "NBL",
-   "game": "Illawarra Hawks v Sydney Kings",
-   "selection": "Illawarra Hawks",
-   "book": "tab",
-   "odds": 2.3,
-   "fair_odds": 2.001454986654652,
-   "edge": 0.1491639908646425,
-   "commence": "2026-12-04T08:36:00Z",
-   "status": "bet"
+   "t": "2026-12-03T11:28:01Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "basketball_nbl",
+    "icehockey_nhl",
+    "basketball_nba",
+    "soccer_spain_la_liga",
+    "soccer_italy_serie_a",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "soccer_epl",
+    "soccer_australia_aleague",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 10.0
   }
  ],
- "credits_remaining": 487.0
+ "last_scan": [],
+ "credits_remaining": 477.0
 }
