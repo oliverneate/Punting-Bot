@@ -1,34 +1,8 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 982.8869,
+ "cash": 1029.9909,
  "open": [
-  {
-   "book": "tab",
-   "selection": "Illawarra Hawks",
-   "odds": 2.3,
-   "fair_prob": 0.49963651776723594,
-   "fair_odds": 2.001454986654652,
-   "edge": 0.1491639908646425,
-   "books_used": 7,
-   "sharp": true,
-   "event_id": "41c5bb139b8fa5d66b5f1119414e8482",
-   "sport": "basketball_nbl",
-   "league": "NBL",
-   "country": "Australia",
-   "commence": "2026-12-04T08:36:00Z",
-   "game": "Illawarra Hawks v Sydney Kings",
-   "outcomes": [
-    "Illawarra Hawks",
-    "Sydney Kings"
-   ],
-   "id": "013680de68",
-   "placed": "2026-12-02T11:20:42Z",
-   "stake": 20.48,
-   "close_fair_prob": 0.40692034980911973,
-   "close_best_odds": 2.4,
-   "close_seen": "2026-12-03T11:28:01Z"
-  },
   {
    "book": "unibet",
    "selection": "Boston Celtics",
@@ -51,9 +25,9 @@
    "id": "f80f65aa3d",
    "placed": "2026-12-04T10:15:43Z",
    "stake": 20.48,
-   "close_fair_prob": 0.6206528265247964,
-   "close_best_odds": 1.71,
-   "close_seen": "2026-12-04T10:15:43Z"
+   "close_fair_prob": 0.6509823316035265,
+   "close_best_odds": 1.53,
+   "close_seen": "2026-12-05T10:00:01Z"
   }
  ],
  "settled": [
@@ -269,6 +243,36 @@
    "payout": 46.86,
    "profit": 26.92,
    "settled_at": "2026-12-02T11:20:42Z"
+  },
+  {
+   "book": "tab",
+   "selection": "Illawarra Hawks",
+   "odds": 2.3,
+   "fair_prob": 0.49963651776723594,
+   "fair_odds": 2.001454986654652,
+   "edge": 0.1491639908646425,
+   "books_used": 7,
+   "sharp": true,
+   "event_id": "41c5bb139b8fa5d66b5f1119414e8482",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-04T08:36:00Z",
+   "game": "Illawarra Hawks v Sydney Kings",
+   "outcomes": [
+    "Illawarra Hawks",
+    "Sydney Kings"
+   ],
+   "id": "013680de68",
+   "placed": "2026-12-02T11:20:42Z",
+   "stake": 20.48,
+   "close_fair_prob": 0.40692034980911973,
+   "close_best_odds": 2.4,
+   "close_seen": "2026-12-03T11:28:01Z",
+   "result": "won",
+   "payout": 47.1,
+   "profit": 26.62,
+   "settled_at": "2026-12-05T10:00:01Z"
   }
  ],
  "history": [
@@ -391,6 +395,11 @@
    "t": "2026-12-04T10:15:43Z",
    "equity": 1023.85,
    "cash": 982.89
+  },
+  {
+   "t": "2026-12-05T10:00:01Z",
+   "equity": 1050.47,
+   "cash": 1029.99
   }
  ],
  "runs": [
@@ -738,20 +747,24 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 9.0
-  }
- ],
- "last_scan": [
+  },
   {
-   "league": "NBA",
-   "game": "Detroit Pistons v Boston Celtics",
-   "selection": "Boston Celtics",
-   "book": "unibet",
-   "odds": 1.71,
-   "fair_odds": 1.6112067121312754,
-   "edge": 0.06131633335740183,
-   "commence": "2026-12-06T00:40:00Z",
-   "status": "bet"
+   "t": "2026-12-05T10:00:01Z",
+   "settled": 1,
+   "placed": 0,
+   "scanned": [
+    "basketball_nba",
+    "americanfootball_nfl",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "soccer_italy_serie_a",
+    "soccer_australia_aleague",
+    "basketball_nbl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 9.0
   }
  ],
- "credits_remaining": 468.0
+ "last_scan": [],
+ "credits_remaining": 459.0
 }
