@@ -418,6 +418,11 @@
    "t": "2026-12-08T10:18:07Z",
    "equity": 1065.01,
    "cash": 1065.01
+  },
+  {
+   "t": "2026-12-09T10:55:20Z",
+   "equity": 1065.01,
+   "cash": 1065.01
   }
  ],
  "runs": [
@@ -818,8 +823,23 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 4.0
+  },
+  {
+   "t": "2026-12-09T10:55:20Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "soccer_uefa_champs_league",
+    "basketball_nba",
+    "icehockey_nhl",
+    "soccer_australia_aleague",
+    "basketball_nbl",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 6.0
   }
  ],
  "last_scan": [],
- "credits_remaining": 447.0
+ "credits_remaining": 441.0
 }
