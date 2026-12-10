@@ -1,8 +1,35 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 1065.0117,
- "open": [],
+ "cash": 1050.6117,
+ "open": [
+  {
+   "book": "sportsbet",
+   "selection": "Sydney Kings",
+   "odds": 1.6,
+   "fair_prob": 0.6452773167297022,
+   "fair_odds": 1.5497212966791551,
+   "edge": 0.03244370676752362,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "ac9f448f97cd0f193728fc85938301aa",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-11T06:30:00Z",
+   "game": "New Zealand Breakers v Sydney Kings",
+   "outcomes": [
+    "New Zealand Breakers",
+    "Sydney Kings"
+   ],
+   "id": "b90c2951f2",
+   "placed": "2026-12-10T10:50:32Z",
+   "stake": 14.4,
+   "close_fair_prob": 0.6452773167297022,
+   "close_best_odds": 1.6,
+   "close_seen": "2026-12-10T10:50:32Z"
+  }
+ ],
  "settled": [
   {
    "book": "sportsbet",
@@ -423,6 +450,11 @@
    "t": "2026-12-09T10:55:20Z",
    "equity": 1065.01,
    "cash": 1065.01
+  },
+  {
+   "t": "2026-12-10T10:50:32Z",
+   "equity": 1065.01,
+   "cash": 1050.61
   }
  ],
  "runs": [
@@ -838,8 +870,39 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 6.0
+  },
+  {
+   "t": "2026-12-10T10:50:32Z",
+   "settled": 0,
+   "placed": 1,
+   "scanned": [
+    "basketball_nba",
+    "icehockey_nhl",
+    "soccer_australia_aleague",
+    "basketball_nbl",
+    "soccer_spain_la_liga",
+    "soccer_italy_serie_a",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "cricket_big_bash",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 10.0
   }
  ],
- "last_scan": [],
- "credits_remaining": 441.0
+ "last_scan": [
+  {
+   "league": "NBL",
+   "game": "New Zealand Breakers v Sydney Kings",
+   "selection": "Sydney Kings",
+   "book": "sportsbet",
+   "odds": 1.6,
+   "fair_odds": 1.5497212966791551,
+   "edge": 0.03244370676752362,
+   "commence": "2026-12-11T06:30:00Z",
+   "status": "bet"
+  }
+ ],
+ "credits_remaining": 431.0
 }
