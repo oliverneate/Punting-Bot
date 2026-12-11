@@ -1,35 +1,8 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 1050.6117,
- "open": [
-  {
-   "book": "sportsbet",
-   "selection": "Sydney Kings",
-   "odds": 1.6,
-   "fair_prob": 0.6452773167297022,
-   "fair_odds": 1.5497212966791551,
-   "edge": 0.03244370676752362,
-   "books_used": 8,
-   "sharp": true,
-   "event_id": "ac9f448f97cd0f193728fc85938301aa",
-   "sport": "basketball_nbl",
-   "league": "NBL",
-   "country": "Australia",
-   "commence": "2026-12-11T06:30:00Z",
-   "game": "New Zealand Breakers v Sydney Kings",
-   "outcomes": [
-    "New Zealand Breakers",
-    "Sydney Kings"
-   ],
-   "id": "b90c2951f2",
-   "placed": "2026-12-10T10:50:32Z",
-   "stake": 14.4,
-   "close_fair_prob": 0.6452773167297022,
-   "close_best_odds": 1.6,
-   "close_seen": "2026-12-10T10:50:32Z"
-  }
- ],
+ "cash": 1073.6517,
+ "open": [],
  "settled": [
   {
    "book": "sportsbet",
@@ -303,6 +276,36 @@
    "payout": 35.02,
    "profit": 14.54,
    "settled_at": "2026-12-06T09:59:21Z"
+  },
+  {
+   "book": "sportsbet",
+   "selection": "Sydney Kings",
+   "odds": 1.6,
+   "fair_prob": 0.6452773167297022,
+   "fair_odds": 1.5497212966791551,
+   "edge": 0.03244370676752362,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "ac9f448f97cd0f193728fc85938301aa",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-11T06:30:00Z",
+   "game": "New Zealand Breakers v Sydney Kings",
+   "outcomes": [
+    "New Zealand Breakers",
+    "Sydney Kings"
+   ],
+   "id": "b90c2951f2",
+   "placed": "2026-12-10T10:50:32Z",
+   "stake": 14.4,
+   "close_fair_prob": 0.6452773167297022,
+   "close_best_odds": 1.6,
+   "close_seen": "2026-12-10T10:50:32Z",
+   "result": "won",
+   "payout": 23.04,
+   "profit": 8.64,
+   "settled_at": "2026-12-11T10:49:08Z"
   }
  ],
  "history": [
@@ -455,6 +458,11 @@
    "t": "2026-12-10T10:50:32Z",
    "equity": 1065.01,
    "cash": 1050.61
+  },
+  {
+   "t": "2026-12-11T10:49:08Z",
+   "equity": 1073.65,
+   "cash": 1073.65
   }
  ],
  "runs": [
@@ -889,20 +897,18 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 10.0
-  }
- ],
- "last_scan": [
+  },
   {
-   "league": "NBL",
-   "game": "New Zealand Breakers v Sydney Kings",
-   "selection": "Sydney Kings",
-   "book": "sportsbet",
-   "odds": 1.6,
-   "fair_odds": 1.5497212966791551,
-   "edge": 0.03244370676752362,
-   "commence": "2026-12-11T06:30:00Z",
-   "status": "bet"
+   "t": "2026-12-11T10:49:08Z",
+   "settled": 1,
+   "placed": 0,
+   "scanned": [
+    "soccer_italy_serie_a"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 3.0
   }
  ],
- "credits_remaining": 431.0
+ "last_scan": [],
+ "credits_remaining": 428.0
 }
