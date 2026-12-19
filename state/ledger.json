@@ -1,7 +1,7 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 1043.2917,
+ "cash": 1069.0867,
  "open": [
   {
    "book": "pointsbetau",
@@ -25,35 +25,9 @@
    "id": "faf52b1b85",
    "placed": "2026-12-18T15:43:46Z",
    "stake": 13.61,
-   "close_fair_prob": 0.599432710151083,
-   "close_best_odds": 1.73,
-   "close_seen": "2026-12-18T15:43:46Z"
-  },
-  {
-   "book": "sportsbet",
-   "selection": "Adelaide 36ers",
-   "odds": 1.54,
-   "fair_prob": 0.6712321702129128,
-   "fair_odds": 1.4897974864387131,
-   "edge": 0.03369754212788578,
-   "books_used": 8,
-   "sharp": true,
-   "event_id": "3cd8672c8bc56afee9d23950dbfd7cac",
-   "sport": "basketball_nbl",
-   "league": "NBL",
-   "country": "Australia",
-   "commence": "2026-12-19T06:30:00Z",
-   "game": "Adelaide 36ers v Brisbane Bullets",
-   "outcomes": [
-    "Adelaide 36ers",
-    "Brisbane Bullets"
-   ],
-   "id": "fcd20817c2",
-   "placed": "2026-12-18T15:43:46Z",
-   "stake": 16.75,
-   "close_fair_prob": 0.6712321702129128,
-   "close_best_odds": 1.54,
-   "close_seen": "2026-12-18T15:43:46Z"
+   "close_fair_prob": 0.6264674883616517,
+   "close_best_odds": 1.6,
+   "close_seen": "2026-12-19T14:57:57Z"
   }
  ],
  "settled": [
@@ -359,6 +333,36 @@
    "payout": 23.04,
    "profit": 8.64,
    "settled_at": "2026-12-11T10:49:08Z"
+  },
+  {
+   "book": "sportsbet",
+   "selection": "Adelaide 36ers",
+   "odds": 1.54,
+   "fair_prob": 0.6712321702129128,
+   "fair_odds": 1.4897974864387131,
+   "edge": 0.03369754212788578,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "3cd8672c8bc56afee9d23950dbfd7cac",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-19T06:30:00Z",
+   "game": "Adelaide 36ers v Brisbane Bullets",
+   "outcomes": [
+    "Adelaide 36ers",
+    "Brisbane Bullets"
+   ],
+   "id": "fcd20817c2",
+   "placed": "2026-12-18T15:43:46Z",
+   "stake": 16.75,
+   "close_fair_prob": 0.6712321702129128,
+   "close_best_odds": 1.54,
+   "close_seen": "2026-12-18T15:43:46Z",
+   "result": "won",
+   "payout": 25.8,
+   "profit": 9.05,
+   "settled_at": "2026-12-19T14:57:57Z"
   }
  ],
  "history": [
@@ -551,6 +555,11 @@
    "t": "2026-12-18T15:43:46Z",
    "equity": 1073.65,
    "cash": 1043.29
+  },
+  {
+   "t": "2026-12-19T14:57:57Z",
+   "equity": 1082.7,
+   "cash": 1069.09
   }
  ],
  "runs": [
@@ -1111,31 +1120,27 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 10.0
-  }
- ],
- "last_scan": [
-  {
-   "league": "Big Bash",
-   "game": "Perth Scorchers v Hobart Hurricanes",
-   "selection": "Perth Scorchers",
-   "book": "pointsbetau",
-   "odds": 1.73,
-   "fair_odds": 1.6682439631096486,
-   "edge": 0.03701858856137363,
-   "commence": "2026-12-20T08:15:00Z",
-   "status": "bet"
   },
   {
-   "league": "NBL",
-   "game": "Adelaide 36ers v Brisbane Bullets",
-   "selection": "Adelaide 36ers",
-   "book": "sportsbet",
-   "odds": 1.54,
-   "fair_odds": 1.4897974864387131,
-   "edge": 0.03369754212788578,
-   "commence": "2026-12-19T06:30:00Z",
-   "status": "bet"
+   "t": "2026-12-19T14:57:57Z",
+   "settled": 1,
+   "placed": 0,
+   "scanned": [
+    "cricket_big_bash",
+    "americanfootball_nfl",
+    "icehockey_nhl",
+    "soccer_spain_la_liga",
+    "soccer_italy_serie_a",
+    "soccer_epl",
+    "soccer_germany_bundesliga",
+    "basketball_nba",
+    "soccer_australia_aleague",
+    "basketball_nbl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 12.0
   }
  ],
- "credits_remaining": 375.0
+ "last_scan": [],
+ "credits_remaining": 363.0
 }
