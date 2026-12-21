@@ -591,6 +591,11 @@
    "t": "2026-12-20T15:13:30Z",
    "equity": 1082.7,
    "cash": 1054.19
+  },
+  {
+   "t": "2026-12-21T18:53:35Z",
+   "equity": 1082.7,
+   "cash": 1054.19
   }
  ],
  "runs": [
@@ -1189,20 +1194,24 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 12.0
-  }
- ],
- "last_scan": [
+  },
   {
-   "league": "Big Bash",
-   "game": "Melbourne Stars v Brisbane Heat",
-   "selection": "Melbourne Stars",
-   "book": "sportsbet",
-   "odds": 1.76,
-   "fair_odds": 1.6893376008220344,
-   "edge": 0.04182846527750339,
-   "commence": "2026-12-21T08:15:00Z",
-   "status": "bet"
+   "t": "2026-12-21T18:53:35Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "icehockey_nhl",
+    "basketball_nba",
+    "cricket_big_bash",
+    "basketball_nbl",
+    "soccer_spain_la_liga",
+    "soccer_epl",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 9.0
   }
  ],
- "credits_remaining": 351.0
+ "last_scan": [],
+ "credits_remaining": 342.0
 }
