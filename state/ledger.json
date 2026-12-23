@@ -601,6 +601,11 @@
    "t": "2026-12-22T16:41:38Z",
    "equity": 1082.7,
    "cash": 1054.19
+  },
+  {
+   "t": "2026-12-23T16:33:26Z",
+   "equity": 1082.7,
+   "cash": 1054.19
   }
  ],
  "runs": [
@@ -1228,8 +1233,20 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 6.0
+  },
+  {
+   "t": "2026-12-23T16:33:26Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "basketball_nba",
+    "basketball_nbl",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 5.0
   }
  ],
  "last_scan": [],
- "credits_remaining": 336.0
+ "credits_remaining": 331.0
 }
