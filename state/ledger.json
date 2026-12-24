@@ -1,34 +1,8 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 1054.1867,
+ "cash": 1046.1466999999998,
  "open": [
-  {
-   "book": "pointsbetau",
-   "selection": "Perth Scorchers",
-   "odds": 1.73,
-   "fair_prob": 0.599432710151083,
-   "fair_odds": 1.6682439631096486,
-   "edge": 0.03701858856137363,
-   "books_used": 7,
-   "sharp": true,
-   "event_id": "ffab8cabd52447d6f597bb9305a5f685",
-   "sport": "cricket_big_bash",
-   "league": "Big Bash",
-   "country": "Australia",
-   "commence": "2026-12-20T08:15:00Z",
-   "game": "Perth Scorchers v Hobart Hurricanes",
-   "outcomes": [
-    "Hobart Hurricanes",
-    "Perth Scorchers"
-   ],
-   "id": "faf52b1b85",
-   "placed": "2026-12-18T15:43:46Z",
-   "stake": 13.61,
-   "close_fair_prob": 0.6264674883616517,
-   "close_best_odds": 1.6,
-   "close_seen": "2026-12-19T14:57:57Z"
-  },
   {
    "book": "sportsbet",
    "selection": "Melbourne Stars",
@@ -54,6 +28,32 @@
    "close_fair_prob": 0.5919479916349452,
    "close_best_odds": 1.76,
    "close_seen": "2026-12-20T15:13:30Z"
+  },
+  {
+   "book": "tab",
+   "selection": "Illawarra Hawks",
+   "odds": 2.75,
+   "fair_prob": 0.42134941401452136,
+   "fair_odds": 2.3733271407030747,
+   "edge": 0.15871088853993376,
+   "books_used": 7,
+   "sharp": true,
+   "event_id": "fefd8263b9839beb77bcb70bc6b628aa",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-25T08:36:00Z",
+   "game": "Sydney Kings v Illawarra Hawks",
+   "outcomes": [
+    "Illawarra Hawks",
+    "Sydney Kings"
+   ],
+   "id": "498c43718a",
+   "placed": "2026-12-24T16:26:50Z",
+   "stake": 21.65,
+   "close_fair_prob": 0.42134941401452136,
+   "close_best_odds": 2.75,
+   "close_seen": "2026-12-24T16:26:50Z"
   }
  ],
  "settled": [
@@ -389,6 +389,36 @@
    "payout": 25.8,
    "profit": 9.05,
    "settled_at": "2026-12-19T14:57:57Z"
+  },
+  {
+   "book": "pointsbetau",
+   "selection": "Perth Scorchers",
+   "odds": 1.73,
+   "fair_prob": 0.599432710151083,
+   "fair_odds": 1.6682439631096486,
+   "edge": 0.03701858856137363,
+   "books_used": 7,
+   "sharp": true,
+   "event_id": "ffab8cabd52447d6f597bb9305a5f685",
+   "sport": "cricket_big_bash",
+   "league": "Big Bash",
+   "country": "Australia",
+   "commence": "2026-12-20T08:15:00Z",
+   "game": "Perth Scorchers v Hobart Hurricanes",
+   "outcomes": [
+    "Hobart Hurricanes",
+    "Perth Scorchers"
+   ],
+   "id": "faf52b1b85",
+   "placed": "2026-12-18T15:43:46Z",
+   "stake": 13.61,
+   "close_fair_prob": 0.6264674883616517,
+   "close_best_odds": 1.6,
+   "close_seen": "2026-12-19T14:57:57Z",
+   "result": "void",
+   "payout": 13.61,
+   "profit": 0.0,
+   "settled_at": "2026-12-24T16:26:50Z"
   }
  ],
  "history": [
@@ -606,6 +636,11 @@
    "t": "2026-12-23T16:33:26Z",
    "equity": 1082.7,
    "cash": 1054.19
+  },
+  {
+   "t": "2026-12-24T16:26:50Z",
+   "equity": 1082.7,
+   "cash": 1046.15
   }
  ],
  "runs": [
@@ -1245,8 +1280,35 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 5.0
+  },
+  {
+   "t": "2026-12-24T16:26:50Z",
+   "settled": 1,
+   "placed": 1,
+   "scanned": [
+    "soccer_epl",
+    "basketball_nba",
+    "americanfootball_nfl",
+    "cricket_big_bash",
+    "basketball_nbl",
+    "soccer_australia_aleague"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 8.0
   }
  ],
- "last_scan": [],
- "credits_remaining": 331.0
+ "last_scan": [
+  {
+   "league": "NBL",
+   "game": "Sydney Kings v Illawarra Hawks",
+   "selection": "Illawarra Hawks",
+   "book": "tab",
+   "odds": 2.75,
+   "fair_odds": 2.3733271407030747,
+   "edge": 0.15871088853993376,
+   "commence": "2026-12-25T08:36:00Z",
+   "status": "bet"
+  }
+ ],
+ "credits_remaining": 323.0
 }
