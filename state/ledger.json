@@ -653,6 +653,11 @@
    "t": "2026-12-25T16:31:27Z",
    "equity": 1120.58,
    "cash": 1120.58
+  },
+  {
+   "t": "2026-12-26T15:39:52Z",
+   "equity": 1120.58,
+   "cash": 1120.58
   }
  ],
  "runs": [
@@ -1320,8 +1325,20 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 8.0
+  },
+  {
+   "t": "2026-12-26T15:39:52Z",
+   "settled": 0,
+   "placed": 0,
+   "scanned": [
+    "icehockey_nhl",
+    "soccer_epl",
+    "cricket_big_bash"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 3.0
   }
  ],
  "last_scan": [],
- "credits_remaining": 315.0
+ "credits_remaining": 312.0
 }
