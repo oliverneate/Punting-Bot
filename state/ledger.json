@@ -1,8 +1,35 @@
 {
  "started": "2026-11-11T10:26:11Z",
  "start_bankroll": 1000,
- "cash": 1120.5841999999998,
- "open": [],
+ "cash": 1113.6441999999997,
+ "open": [
+  {
+   "book": "ladbrokes_au",
+   "selection": "S.E. Melbourne Phoenix",
+   "odds": 2.5,
+   "fair_prob": 0.41487013104208875,
+   "fair_odds": 2.410392855923748,
+   "edge": 0.0371753276052218,
+   "books_used": 8,
+   "sharp": true,
+   "event_id": "656a613e0c0be9959789610b49853fc3",
+   "sport": "basketball_nbl",
+   "league": "NBL",
+   "country": "Australia",
+   "commence": "2026-12-31T06:36:00Z",
+   "game": "Illawarra Hawks v S.E. Melbourne Phoenix",
+   "outcomes": [
+    "Illawarra Hawks",
+    "S.E. Melbourne Phoenix"
+   ],
+   "id": "8ffb8fdb75",
+   "placed": "2026-12-30T16:57:56Z",
+   "stake": 6.94,
+   "close_fair_prob": 0.41487013104208875,
+   "close_best_odds": 2.5,
+   "close_seen": "2026-12-30T16:57:56Z"
+  }
+ ],
  "settled": [
   {
    "book": "sportsbet",
@@ -673,6 +700,11 @@
    "t": "2026-12-29T17:11:36Z",
    "equity": 1120.58,
    "cash": 1120.58
+  },
+  {
+   "t": "2026-12-30T16:57:56Z",
+   "equity": 1120.58,
+   "cash": 1113.64
   }
  ],
  "runs": [
@@ -1397,8 +1429,36 @@
    ],
    "skipped_for_budget": [],
    "credits_used": 4.0
+  },
+  {
+   "t": "2026-12-30T16:57:56Z",
+   "settled": 0,
+   "placed": 1,
+   "scanned": [
+    "icehockey_nhl",
+    "soccer_epl",
+    "basketball_nba",
+    "soccer_australia_aleague",
+    "cricket_big_bash",
+    "basketball_nbl",
+    "americanfootball_nfl"
+   ],
+   "skipped_for_budget": [],
+   "credits_used": 7.0
   }
  ],
- "last_scan": [],
- "credits_remaining": 294.0
+ "last_scan": [
+  {
+   "league": "NBL",
+   "game": "Illawarra Hawks v S.E. Melbourne Phoenix",
+   "selection": "S.E. Melbourne Phoenix",
+   "book": "ladbrokes_au",
+   "odds": 2.5,
+   "fair_odds": 2.410392855923748,
+   "edge": 0.0371753276052218,
+   "commence": "2026-12-31T06:36:00Z",
+   "status": "bet"
+  }
+ ],
+ "credits_remaining": 287.0
 }
